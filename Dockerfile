@@ -3,7 +3,7 @@
 #
 # The Go module path (github.com/konflux-ci/sample-component-golang) intentionally
 # matches the public mirror repo, not this updater repo.
-FROM registry.access.redhat.com/hi/go@sha256:fb421eef89a863aec19d1a2b1eee53c8f2901adbfabe3e67abbf956b59ab137d AS builder
+FROM registry.access.redhat.com/hi/go@sha256:4ab5716af6e999011ae195f0f1753cfc6e55e84ee63ba8bd5b74b1e81024bab3 AS builder
 
 WORKDIR /workspace
 
